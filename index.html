@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trà Vinh - Vùng Đất Của Những Điều Kỳ Diệu</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<audio id="bgMusic" loop>
+  <source src="background.mp3.mp3" type="audio/mpeg"/>
+  <source src="background.mp3.mp3 " type="audio/ogg"/>
+</audio>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵 Bật nhạc</button>
+
+<!-- Banner gợi ý -->
+<div class="music-notice" id="musicNotice">
+  🎵 Nhấn vào đây để bật nhạc nền
+  <button class="notice-close" onclick="dismissNotice(event)">✕</button>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="header-overlay">
+    <h1 class="site-title"> TRÀ VINH</h1>
+    <p class="site-subtitle">Vùng đất xanh mát — Văn hoá Khmer đậm đà</p>
+    <nav>
+      <a href="#intro">Giới Thiệu</a>
+      <a href="#dacsan">Đặc Sản</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== GIỚI THIỆU ===== -->
+<section id="intro" class="section section-light">
+  <div class="container">
+    <h2 class="section-title">🏞️ Giới Thiệu Tỉnh Trà Vinh</h2>
+    <div class="intro-text">
+      <p><strong>Trà Vinh</strong> là tỉnh ven biển thuộc vùng đồng bằng sông Cửu Long,
+        nằm giữa sông Tiền và sông Hậu, có diện tích khoảng <strong>2.358 km²</strong>
+        và dân số hơn <strong>1 triệu người</strong>.</p>
+      <p>Trà Vinh nổi tiếng với cộng đồng người <strong>Khmer</strong> sinh sống lâu đời,
+        tạo nên bản sắc văn hóa độc đáo với hàng trăm ngôi chùa Khmer cổ kính,
+        lễ hội truyền thống phong phú như <em>Chôl Chnăm Thmây</em>, <em>Ok Om Bok</em>.</p>
+      <p>Thiên nhiên Trà Vinh ưu đãi với hệ thống sông ngòi chằng chịt, rừng dừa xanh bát ngát,
+        bãi biển hoang sơ và những cù lao thơ mộng — điểm đến lý tưởng cho du khách muốn
+        khám phá văn hoá miền Tây Nam Bộ.Cũng nhờ vào thiên nhiên trù phú và sự giao thoa của nhiều nền văn hóa với nhau mà Trà Vinh sản sinh ra vô số món ăn,đặc sản thơm ngon gây nhớ nhung cho bất kì ai ghé ngang mảnh đất này</p>
+      <div class="info-grid">
+        <div class="info-card">📍 Vị trí: ĐBSCL</div>
+        <div class="info-card">📐 Diện tích: 2.358 km²</div>
+        <div class="info-card">👥 Dân số: ~1 triệu</div>
+        <div class="info-card">🏛️ Tỉnh lỵ: TP. Trà Vinh</div>
+        <div class="info-card">🛕 Chùa Khmer: 140+ ngôi</div>
+        <div class="info-card">🌊 Bờ biển: 65 km</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== ĐẶC SẢN ===== -->
+<section id="dacsan" class="section section-light">
+  <div class="container">
+    <h2 class="section-title"> Đặc Sản Trà Vinh</h2>
+
+    <!-- 1. Rượu Xuân Thạnh -->
+    <div class="place-card">
+      <h3 class="place-title">🍶 Rượu Xuân Thạnh</h3>
+      <div class="carousel" id="carousel-ruouxuanthanh">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/ruouxuanthanh1.jpg" alt="Rượu Xuân Thạnh 1"/></div>
+          <div class="carousel-slide"><img src="images/ruouxuanthanh2.jpg" alt="Rượu Xuân Thạnh 2"/></div>
+          <div class="carousel-slide"><img src="images/ruouxuanthanh3.jpg" alt="Rượu Xuân Thạnh 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-ruouxuanthanh', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-ruouxuanthanh', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-ruouxuanthanh"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Rượu Xuân Thạnh</strong> là đặc sản nổi tiếng của làng nghề truyền thống
+          tại xã Xuân Thạnh, huyện Trà Cú — được nấu từ <strong>gạo nếp nguyên chất</strong>
+          theo phương pháp thủ công gia truyền hàng trăm năm.</p>
+        <p>Rượu có hương thơm đặc trưng, vị thanh dịu, nồng độ vừa phải. Đây là sản phẩm
+          được công nhận thương hiệu OCOP và là món quà biếu đặc trưng khi đến thăm Trà Vinh.
+          Rượu Xuân Thạnh được dùng trong các dịp lễ, Tết, cưới hỏi của người dân địa phương.</p>
+        <ul>
+          <li>📌 Xuất xứ: Xã Xuân Thạnh, huyện Trà Cú</li>
+          <li>🌾 Nguyên liệu: Gạo nếp, men lá truyền thống</li>
+          <li>⭐ Chứng nhận: OCOP 4 sao</li>
+        </ul>
+        <div class="star-rating" id="rating-ruouxuanthanh">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="ruouxuanthanh">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-ruouxuanthanh"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Bánh Tét Trà Cuôn -->
+    <div class="place-card">
+      <h3 class="place-title">🟢 Bánh Tét Trà Cuôn</h3>
+      <div class="carousel" id="carousel-banhtet">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/banhtet1.jpg" alt="Bánh Tét Trà Cuôn 1"/></div>
+          <div class="carousel-slide"><img src="images/banhtet2.jpg" alt="Bánh Tét Trà Cuôn 2"/></div>
+          <div class="carousel-slide"><img src="images/banhtet3.jpg" alt="Bánh Tét Trà Cuôn 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-banhtet', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-banhtet', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-banhtet"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bánh tét Trà Cuôn</strong> là đặc sản lừng danh của thị trấn Trà Cuôn,
+          huyện Trà Cú. Bánh được làm từ nếp ngon bọc nhân đậu xanh và thịt heo,
+          gói bằng lá chuối rồi nấu chín trong nhiều giờ.</p>
+        <p>Điểm đặc biệt là bánh tét Trà Cuôn có <strong>lớp nếp dẻo mịn</strong>,
+          nhân đậu xanh béo bùi, thơm mùi lá chuối đặc trưng. Bánh được gói nhỏ xinh,
+          thuận tiện để làm quà. Đây là món không thể thiếu trong mâm lễ Tết của người Trà Vinh.</p>
+        <ul>
+          <li>📌 Xuất xứ: Thị trấn Trà Cuôn, huyện Trà Cú</li>
+          <li>🌿 Nguyên liệu: Nếp, đậu xanh, thịt heo, lá chuối</li>
+          <li>⭐ Đặc điểm: Nếp dẻo, nhân béo, hương thơm đặc trưng</li>
+        </ul>
+        <div class="star-rating" id="rating-banhtet">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="banhtet">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-banhtet"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Dừa Sáp Cầu Kè -->
+    <div class="place-card">
+      <h3 class="place-title">🥥 Dừa Sáp Cầu Kè</h3>
+      <div class="carousel" id="carousel-duasap">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/duasap1.jpg" alt="Dừa Sáp 1"/></div>
+          <div class="carousel-slide"><img src="images/duasap2.jpg" alt="Dừa Sáp 2"/></div>
+          <div class="carousel-slide"><img src="images/duasap3.jpg" alt="Dừa Sáp 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-duasap', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-duasap', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-duasap"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Dừa sáp Cầu Kè</strong> là loại dừa đặc biệt và quý hiếm chỉ có ở huyện Cầu Kè,
+          Trà Vinh. Khác với dừa thường, phần cơm dừa sáp có cấu trúc <strong>đặc sệt, mềm mịn</strong>
+          như sáp, nước dừa sệt và béo ngậy.</p>
+        <p>Dừa sáp được dùng để làm nhiều món ngon: sinh tố dừa sáp, kem dừa sáp, chè dừa sáp...
+          Đây là loại trái cây đặc sản được xem như <em>"vàng trắng"</em> của Trà Vinh,
+          giá cao hơn dừa thường nhiều lần và rất được ưa chuộng.</p>
+        <ul>
+          <li>📌 Xuất xứ: Huyện Cầu Kè, Trà Vinh</li>
+          <li>🥥 Đặc điểm: Cơm dừa đặc sệt như sáp, béo ngậy</li>
+          <li>⭐ Đặc sản: Độc quyền tại Cầu Kè</li>
+        </ul>
+        <div class="star-rating" id="rating-duasap">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="duasap">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-duasap"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Bún Nước Lèo -->
+    <div class="place-card">
+      <h3 class="place-title">🍜 Bún Nước Lèo</h3>
+      <div class="carousel" id="carousel-bunnuoclèo">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/bunnuoclèo1.jpg" alt="Bún Nước Lèo 1"/></div>
+          <div class="carousel-slide"><img src="images/bunnuoclèo2.jpg" alt="Bún Nước Lèo 2"/></div>
+          <div class="carousel-slide"><img src="images/bunnuoclèo3.jpg" alt="Bún Nước Lèo 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-bunnuoclèo', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-bunnuoclèo', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-bunnuoclèo"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bún nước lèo</strong> là món ăn đặc trưng của người Khmer Trà Vinh,
+          được nấu từ nước dùng xương heo hầm với <strong>mắm bò hóc</strong> (prahok) —
+          loại mắm truyền thống của người Khmer.</p>
+        <p>Tô bún thơm ngào ngạt mùi sả, ngải bún, được ăn kèm với cá lóc đồng,
+          tôm tươi, thịt heo quay, rau sống và giá đỗ. Vị nước lèo ngọt béo, đậm đà
+          rất khác biệt so với bún của các tỉnh khác — là món ăn sáng phổ biến nhất ở Trà Vinh.</p>
+        <ul>
+          <li>🍽️ Thành phần: Bún, cá lóc, tôm, mắm bò hóc</li>
+          <li>🌿 Ăn kèm: Rau sống, giá đỗ, chanh, ớt</li>
+          <li>⭐ Đặc trưng: Hương vị Khmer độc đáo</li>
+        </ul>
+        <div class="star-rating" id="rating-bunnuoclèo">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="bunnuoclèo">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-bunnuoclèo"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Cốm Dẹp -->
+    <div class="place-card">
+      <h3 class="place-title">🌾 Cốm Dẹp</h3>
+      <div class="carousel" id="carousel-comdep">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/comdep1.jpg" alt="Cốm Dẹp 1"/></div>
+          <div class="carousel-slide"><img src="images/comdep2.jpg" alt="Cốm Dẹp 2"/></div>
+          <div class="carousel-slide"><img src="images/comdep3.jpg" alt="Cốm Dẹp 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-comdep', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-comdep', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-comdep"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Cốm dẹp</strong> là món ăn truyền thống của người Khmer, được làm từ
+          <strong>nếp non</strong> rang rồi giã dẹp, có màu xanh nhạt tự nhiên và hương thơm đặc trưng.</p>
+        <p>Cốm dẹp thường được ăn với dừa nạo và đường thốt nốt — sự kết hợp tạo nên vị
+          ngọt thanh, béo bùi, thơm ngon khó quên. Cốm dẹp gắn liền với lễ hội
+          <em>Ok Om Bok</em> (lễ cúng trăng) — món lễ vật dâng cúng Thần Mặt Trăng.</p>
+        <ul>
+          <li>🌾 Nguyên liệu: Nếp non, dừa nạo, đường thốt nốt</li>
+          <li>🎋 Dịp đặc biệt: Lễ Ok Om Bok (rằm tháng 10)</li>
+          <li>⭐ Hương vị: Thơm dẻo, ngọt béo đặc trưng</li>
+        </ul>
+        <div class="star-rating" id="rating-comdep">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="comdep">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-comdep"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Bánh Canh Bến Có -->
+    <div class="place-card">
+      <h3 class="place-title">🥣 Bánh Canh Bến Có</h3>
+      <div class="carousel" id="carousel-banhcanh">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/banhcanh1.jpg" alt="Bánh Canh Bến Có 1"/></div>
+          <div class="carousel-slide"><img src="images/banhcanh2.jpg" alt="Bánh Canh Bến Có 2"/></div>
+          <div class="carousel-slide"><img src="images/banhcanh3.jpg" alt="Bánh Canh Bến Có 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-banhcanh', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-banhcanh', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-banhcanh"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bánh canh Bến Có</strong> là đặc sản nổi tiếng của phường Bến Có,
+          TP. Trà Vinh. Sợi bánh canh được làm từ bột gạo xay thủ công, to mập,
+          dai mềm — khác hoàn toàn so với bánh canh nơi khác.</p>
+        <p>Nước dùng được ninh từ <strong>xương heo và tôm</strong> trong nhiều giờ,
+          tạo vị ngọt tự nhiên đậm đà. Bánh được ăn kèm với tôm, chả cá, giò heo,
+          hành phi vàng và rau thơm — tô bánh canh đơn giản nhưng hương vị lại vô cùng đặc sắc.</p>
+        <ul>
+          <li>📌 Xuất xứ: Phường Bến Có, TP. Trà Vinh</li>
+          <li>🦐 Topping: Tôm, chả cá, giò heo, hành phi</li>
+          <li>⭐ Đặc điểm: Sợi bánh thủ công, nước dùng ngọt tự nhiên</li>
+        </ul>
+        <div class="star-rating" id="rating-banhcanh">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="banhcanh">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-banhcanh"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Chè Thốt Nốt -->
+    <div class="place-card">
+      <h3 class="place-title">🍮 Chè Thốt Nốt</h3>
+      <div class="carousel" id="carousel-chethaotnot">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/chethaotnot1.jpg" alt="Chè Thốt Nốt 1"/></div>
+          <div class="carousel-slide"><img src="images/chethaotnot2.jpg" alt="Chè Thốt Nốt 2"/></div>
+          <div class="carousel-slide"><img src="images/chethaotnot3.jpg" alt="Chè Thốt Nốt 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-chethaotnot', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-chethaotnot', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-chethaotnot"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Chè thốt nốt</strong> là món tráng miệng đặc trưng của vùng đất Khmer
+          Trà Vinh, được nấu từ <strong>nước thốt nốt tươi</strong> kết hợp với đậu xanh,
+          bột báng, nước cốt dừa.</p>
+        <p>Vị ngọt thanh tự nhiên của thốt nốt hòa quyện cùng béo ngậy của nước cốt dừa
+          tạo nên hương vị khó quên. Chè thốt nốt thường được bán trong những trái thốt nốt
+          tươi hoặc ly đá bào — món giải nhiệt tuyệt vời những ngày nắng nóng miền Tây.</p>
+        <ul>
+          <li>🌴 Nguyên liệu: Thốt nốt, đậu xanh, bột báng, nước cốt dừa</li>
+          <li>🍧 Dùng lạnh: Ăn kèm đá bào rất ngon</li>
+          <li>⭐ Đặc trưng: Ngọt thanh tự nhiên, hương thốt nốt đặc biệt</li>
+        </ul>
+        <div class="star-rating" id="rating-chethaotnot">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="chethaotnot">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-chethaotnot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Gỏi Ngó Sen -->
+    <div class="place-card">
+      <h3 class="place-title">🪷 Gỏi Ngó Sen</h3>
+      <div class="carousel" id="carousel-goinosen">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/goinosen1.jpg" alt="Gỏi Ngó Sen 1"/></div>
+          <div class="carousel-slide"><img src="images/goinosen2.jpg" alt="Gỏi Ngó Sen 2"/></div>
+          <div class="carousel-slide"><img src="images/goinosen3.jpg" alt="Gỏi Ngó Sen 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-goinosen', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-goinosen', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-goinosen"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Gỏi ngó sen</strong> là món ăn dân dã mà tinh tế của người Trà Vinh,
+          tận dụng ngó sen tươi từ các ao đầm trồng sen rộng lớn khắp tỉnh.
+          Ngó sen giòn ngọt được trộn cùng <strong>tôm thịt, đậu phộng rang</strong> và nước mắm chua ngọt.</p>
+        <p>Món gỏi có vị chua ngọt hài hòa, giòn sần sật của ngó sen, thơm béo của đậu phộng
+          và tươi ngon của tôm — rất thích hợp làm món khai vị hoặc ăn kèm cơm.
+          Đây là món ăn gắn liền với hình ảnh những đầm sen bát ngát của Trà Vinh.</p>
+        <ul>
+          <li>🪷 Nguyên liệu: Ngó sen, tôm, thịt heo, đậu phộng</li>
+          <li>🥗 Nước trộn: Nước mắm chua ngọt, tỏi ớt</li>
+          <li>⭐ Đặc điểm: Giòn ngọt tự nhiên, thanh mát</li>
+        </ul>
+        <div class="star-rating" id="rating-goinosen">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="goinosen">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-goinosen"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Bánh Ống Lá Dứa -->
+    <div class="place-card">
+      <h3 class="place-title">🟩 Bánh Ống Lá Dứa</h3>
+      <div class="carousel" id="carousel-banhokladua">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/banhokladua1.jpg" alt="Bánh Ống Lá Dứa 1"/></div>
+          <div class="carousel-slide"><img src="images/banhokladua2.jpg" alt="Bánh Ống Lá Dứa 2"/></div>
+          <div class="carousel-slide"><img src="images/banhokladua3.jpg" alt="Bánh Ống Lá Dứa 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-banhokladua', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-banhokladua', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-banhokladua"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bánh ống lá dứa</strong> là món bánh dân gian độc đáo của Trà Vinh,
+          được làm từ <strong>bột gạo pha nước lá dứa</strong> tạo màu xanh tự nhiên đẹp mắt,
+          đổ vào khuôn ống tre nhỏ rồi hấp chín.</p>
+        <p>Bánh có hình trụ dài, màu xanh bắt mắt, mềm mịn bên trong và thường được ăn kèm
+          với <strong>nước cốt dừa béo ngậy</strong> rắc mè rang. Hương thơm của lá dứa
+          hòa quyện với vị béo ngọt của dừa tạo nên món ăn vặt hấp dẫn khó quên.</p>
+        <ul>
+          <li>🌿 Nguyên liệu: Bột gạo, lá dứa, nước cốt dừa, mè rang</li>
+          <li>🎋 Khuôn: Ống tre truyền thống</li>
+          <li>⭐ Đặc điểm: Màu xanh tự nhiên, hương lá dứa thơm dịu</li>
+        </ul>
+        <div class="star-rating" id="rating-banhokladua">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="banhokladua">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-banhokladua"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Mắm Kho -->
+    <div class="place-card">
+      <h3 class="place-title">🐟 Mắm Kho</h3>
+      <div class="carousel" id="carousel-mamkho">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/mamkho1.jpg" alt="Mắm Kho 1"/></div>
+          <div class="carousel-slide"><img src="images/mamkho2.jpg" alt="Mắm Kho 2"/></div>
+          <div class="carousel-slide"><img src="images/mamkho3.jpg" alt="Mắm Kho 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-mamkho', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-mamkho', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-mamkho"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Mắm kho</strong> là món ăn đậm chất miền Tây của người Trà Vinh,
+          được nấu từ <strong>mắm cá lóc hoặc mắm cá sặc</strong> ủ truyền thống,
+          kho cùng thịt heo ba chỉ, sả, ớt và tôm tươi.</p>
+        <p>Nồi mắm kho sôi sùng sục, mùi thơm nức mũi, vị mặn mà đậm đà đặc trưng.
+          Món này thường ăn kèm với rau lang luộc, bông điên điển, cà tím, khế chua
+          — tạo nên bữa cơm quê giản dị mà no lòng, rất được lòng người dân địa phương.</p>
+        <ul>
+          <li>🐠 Nguyên liệu: Mắm cá lóc, thịt heo, tôm, sả, ớt</li>
+          <li>🥬 Ăn kèm: Rau lang, bông điên điển, cà tím, khế</li>
+          <li>⭐ Đặc trưng: Đậm đà mắm miền Tây, ấm lòng ngày mưa</li>
+        </ul>
+        <div class="star-rating" id="rating-mamkho">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="mamkho">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-mamkho"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11. Lẩu Mắm -->
+    <div class="place-card">
+      <h3 class="place-title">🫕 Lẩu Mắm</h3>
+      <div class="carousel" id="carousel-laumam">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/laumam1.jpg" alt="Lẩu Mắm 1"/></div>
+          <div class="carousel-slide"><img src="images/laumam2.jpg" alt="Lẩu Mắm 2"/></div>
+          <div class="carousel-slide"><img src="images/laumam3.jpg" alt="Lẩu Mắm 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-laumam', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-laumam', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-laumam"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Lẩu mắm</strong> là món ăn đặc sắc của vùng sông nước Trà Vinh,
+          lấy <strong>mắm cá linh hoặc mắm cá sặc</strong> làm nền nước dùng,
+          kết hợp với đủ loại hải sản tươi ngon và rau đồng đặc trưng miền Tây.</p>
+        <p>Nồi lẩu nghi ngút khói, nước dùng sóng sánh, thơm nồng mùi mắm đặc trưng.
+          Thực khách nhúng tôm, mực, cá, thịt heo cùng bông súng, rau muống, kèo nèo,
+          bắp chuối — mỗi miếng nhúng là một trải nghiệm hương vị miền Tây đích thực.</p>
+        <ul>
+          <li>🦞 Hải sản: Tôm, mực, cá, thịt heo ba chỉ</li>
+          <li>🌿 Rau nhúng: Bông súng, kèo nèo, rau muống, bắp chuối</li>
+          <li>⭐ Đặc trưng: Nước lẩu mắm đậm đà, ăn là ghiền</li>
+        </ul>
+        <div class="star-rating" id="rating-laumam">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="laumam">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-laumam"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12. Bánh Củ Cải -->
+    <div class="place-card">
+      <h3 class="place-title">🥕 Bánh Củ Cải</h3>
+      <div class="carousel" id="carousel-banhcucai">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/banhcucai1.jpg" alt="Bánh Củ Cải 1"/></div>
+          <div class="carousel-slide"><img src="images/banhcucai2.jpg" alt="Bánh Củ Cải 2"/></div>
+          <div class="carousel-slide"><img src="images/banhcucai3.jpg" alt="Bánh Củ Cải 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-banhcucai', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-banhcucai', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-banhcucai"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bánh củ cải</strong> là món bánh gốc Hoa du nhập vào Trà Vinh qua cộng đồng
+          người Hoa sinh sống lâu đời tại đây. Bánh được làm từ <strong>củ cải trắng bào sợi</strong>
+          trộn với bột gạo, tôm khô, lạp xưởng rồi hấp thành khối.</p>
+        <p>Bánh có thể ăn hấp hoặc chiên vàng giòn rụm bên ngoài, mềm thơm bên trong.
+          Chấm cùng nước tương ngọt pha ớt, hành lá phi thơm — món ăn sáng hoặc ăn vặt
+          rất được yêu thích tại các chợ và tiệm ăn người Hoa ở Trà Vinh.</p>
+        <ul>
+          <li>🥬 Nguyên liệu: Củ cải trắng, bột gạo, tôm khô, lạp xưởng</li>
+          <li>🍳 Chế biến: Hấp hoặc chiên vàng</li>
+          <li>⭐ Đặc điểm: Giao thoa ẩm thực Hoa — Việt độc đáo</li>
+        </ul>
+        <div class="star-rating" id="rating-banhcucai">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="banhcucai">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-banhcucai"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 13. Chuột Đồng Nướng -->
+    <div class="place-card">
+      <h3 class="place-title">🍖 Chuột Đồng Nướng</h3>
+      <div class="carousel" id="carousel-chuotdongnuong">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/chuotdongnuong1.jpg" alt="Chuột Đồng Nướng 1"/></div>
+          <div class="carousel-slide"><img src="images/chuotdongnuong2.jpg" alt="Chuột Đồng Nướng 2"/></div>
+          <div class="carousel-slide"><img src="images/chuotdongnuong3.jpg" alt="Chuột Đồng Nướng 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-chuotdongnuong', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-chuotdongnuong', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-chuotdongnuong"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Chuột đồng nướng</strong> là đặc sản miền Tây khiến nhiều người ngạc nhiên
+          nhưng ăn một lần là nhớ mãi. Chuột đồng sống ở ruộng lúa Trà Vinh ăn lúa nếp và
+          rau đồng nên thịt <strong>thơm ngon, sạch tự nhiên</strong>.</p>
+        <p>Chuột được làm sạch, ướp sả ớt, mẻ rồi nướng than hồng đến vàng rụm.
+          Thịt chuột đồng dai ngọt, thơm lừng mùi sả nướng, chấm muối ớt chanh hoặc
+          mắm me — món nhậu đặc biệt được nhiều thực khách săn lùng khi đến Trà Vinh.</p>
+        <ul>
+          <li>🌾 Nguồn gốc: Chuột ruộng lúa đồng bằng Trà Vinh</li>
+          <li>🔥 Chế biến: Nướng than, ướp sả ớt mẻ</li>
+          <li>⭐ Đặc điểm: Thịt ngọt dai, thơm tự nhiên, lạ miệng</li>
+        </ul>
+        <div class="star-rating" id="rating-chuotdongnuong">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="chuotdongnuong">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-chuotdongnuong"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 14. Bánh Tằm Bì -->
+    <div class="place-card">
+      <h3 class="place-title">🍝 Bánh Tằm Bì</h3>
+      <div class="carousel" id="carousel-banhtambi">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/banhtambi1.jpg" alt="Bánh Tằm Bì 1"/></div>
+          <div class="carousel-slide"><img src="images/banhtambi2.jpg" alt="Bánh Tằm Bì 2"/></div>
+          <div class="carousel-slide"><img src="images/banhtambi3.jpg" alt="Bánh Tằm Bì 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-banhtambi', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-banhtambi', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-banhtambi"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Bánh tằm bì</strong> là món ăn đặc trưng vùng đồng bằng sông Cửu Long
+          rất phổ biến tại Trà Vinh, với sợi bánh tằm trắng mềm mịn làm từ
+          <strong>bột gạo xay nhuyễn</strong> hấp chín theo từng cọng dài như con tằm.</p>
+        <p>Bánh được bày lên đĩa cùng bì (da heo trộn thính), thịt heo xé, chan nước cốt
+          dừa béo ngậy pha đường và muối. Thêm vào đó là dưa cải, đồ chua, hành phi,
+          đậu phộng rang — tạo nên đĩa bánh đầy màu sắc và hương vị phong phú.</p>
+        <ul>
+          <li>🍜 Nguyên liệu: Bột gạo, bì heo, nước cốt dừa</li>
+          <li>🥗 Ăn kèm: Dưa cải, đồ chua, đậu phộng, hành phi</li>
+          <li>⭐ Đặc điểm: Sợi mềm, vị béo ngọt đặc trưng miền Tây</li>
+        </ul>
+        <div class="star-rating" id="rating-banhtambi">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="banhtambi">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-banhtambi"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 15. Tôm Tích Hấp -->
+    <div class="place-card">
+      <h3 class="place-title">🦐 Tôm Tích Hấp</h3>
+      <div class="carousel" id="carousel-tomtichhap">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/tomtichhap1.jpg" alt="Tôm Tích Hấp 1"/></div>
+          <div class="carousel-slide"><img src="images/tomtichhap2.jpg" alt="Tôm Tích Hấp 2"/></div>
+          <div class="carousel-slide"><img src="images/tomtichhap3.jpg" alt="Tôm Tích Hấp 3"/></div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveCarousel('carousel-tomtichhap', -1)">&#10094;</button>
+        <button class="carousel-btn next" onclick="moveCarousel('carousel-tomtichhap', 1)">&#10095;</button>
+        <div class="carousel-dots" id="dots-carousel-tomtichhap"></div>
+      </div>
+      <div class="place-desc">
+        <p><strong>Tôm tích</strong> (còn gọi là tôm búa, tôm tôm) là loại hải sản đặc sản
+          vùng biển Trà Vinh. Tôm tích được đánh bắt tươi từ vùng biển Duyên Hải,
+          hấp sả gừng giữ nguyên vị ngọt tự nhiên <strong>chắc thịt, ngọt thanh</strong>.</p>
+        <p>Tôm hấp chín có màu đỏ cam bắt mắt, thịt chắc và ngọt đặc trưng của hải sản
+          vùng biển sạch. Chấm cùng muối tiêu chanh hoặc mắm gừng — món ăn đơn giản
+          nhưng cực kỳ tươi ngon, là đặc sản không thể bỏ qua khi thăm vùng biển Trà Vinh.</p>
+        <ul>
+          <li>🌊 Xuất xứ: Vùng biển Duyên Hải, Trà Vinh</li>
+          <li>♨️ Chế biến: Hấp sả gừng, giữ nguyên vị tươi</li>
+          <li>⭐ Đặc điểm: Thịt chắc ngọt, hải sản biển Trà Vinh tươi sạch</li>
+        </ul>
+        <div class="star-rating" id="rating-tomtichhap">
+          <span class="rating-label">Bạn đã thử chưa? Đánh giá ngay:</span>
+          <div class="stars" data-id="tomtichhap">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="rating-result" id="result-tomtichhap"></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>🌴 <strong>Trà Vinh</strong> — Vùng đất của những điều kỳ diệu</p>
+    <p>Khám phá văn hoá Khmer · Thiên nhiên xanh mát · Ẩm thực đậm đà</p>
+    <p class="footer-note">© Trang giới thiệu đặc sản Trà Vinh</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
